@@ -1,0 +1,14 @@
+{
+  "model": "gpt-4o-mini",
+  "input_dir": "corpus",
+  "files": 11,
+  "chunks": 44,
+  "triples_extracted": 772,
+  "triples_upserted": 759,
+  "triples_dedup_skipped": 13,
+  "prompt_tokens": 22116,
+  "completion_tokens": 20088,
+  "total_tokens": 42204,
+  "runtime_seconds": 397.198,
+  "estimated_cost_usd": 0.01537
+}

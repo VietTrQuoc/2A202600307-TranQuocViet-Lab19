@@ -1,0 +1,17 @@
+# Sam Altman
+URL: https://en.wikipedia.org/wiki/Sam_Altman
+
+Samuel Harris Altman (born April 22, 1985) is an American entrepreneur who has been the chief executive officer (CEO) of the artificial intelligence company OpenAI since 2019.
+Altman attended Stanford University for two years before he dropped out and co-founded Loopt, a smartphone geosocial networking service. Loopt was acquired by Green Dot Corporation for $43.4 million. In 2011, Altman joined Y Combinator, a technology startup accelerator and venture capital firm, and was the company's president from 2014 to 2019. He is a billionaire with many investments including Reddit, Worldcoin, and Helion Energy.
+Altman co-founded OpenAI in 2015 and became its CEO in 2019, a role that made him a prominent figure of the AI boom. He supervised the launch of ChatGPT in November 2022. In 2023, he was ousted by the organization's board of directors for not being "consistently candid". The move was met with significant backlash from employees and investors, resulting in Altman's reinstatement five days later and the formation of a new board.
+
+== Business career ==
+
+==== Energy investments ====
+
+Altman is chairman of the board for Helion Energy, a company focused on developing nuclear fusion. He also invested in Exowatt, a solar energy startup that aims to provide clean energy to data centers. In March 2021, Altman and investment banker Michael Klein co-founded AltC Acquisition Corp, a special-purpose acquisition company (SPAC), where he was also the CEO. In May 2024, Oklo Inc. completed a merger with the SPAC to become a public company. Altman remained as chairman of Oklo following the merger until stepping down in April 2025 to "avoid conflict of interest" and "open up opportunities for future deals between OpenAI and Oklo."
+
+==== Deepening investment in OpenAI ====
+
+In 2018, Musk, a long-time personal friend of Altman's, resigned from his Board of Directors seat, citing "a potential future conflict [of interest]" with his role as CEO of Tesla due to Tesla's AI development for self-driving cars. In February 2024, Musk sued OpenAI and Altman, alleging they broke the company's founding agreement by prioritizing profit over benefit to humanity. OpenAI executives, including Altman, dismissed these claims in a blog post. The post said that the startup received only $45 million from Musk instead of his pledged $1 billion, and that Musk proposed to merge it with Tesla.
+In March 2019, Altman left Y Combinator and began focusing full-time as CEO of OpenAI. Through 2017, Brockman and Sutskever oversaw the day to day business and Altman touched base approximately once a week. Sutskever opposed Altman moving to an AI role because Altman's motivation were unclear and it opened the possibility of an "AI dictator". The three leaders made an informal agreement that Altman would step down if the other two requested. OpenAI planned to spend $1 billion "within five years, and possibly much faster". Altman stated that even a billion dollars may turn out to be insufficient, and that the lab may ultimately need "more capital than any non-profit has ever raised" to achieve artificial general intelligence (AGI).

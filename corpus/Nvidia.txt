@@ -1,0 +1,54 @@
+# Nvidia
+URL: https://en.wikipedia.org/wiki/Nvidia
+
+Nvidia Corporation ( en-VID-ee-ə) is an American technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for data science, high-performance computing, video games, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia has been widely described as a Big Tech company.
+Originally focused on GPUs for video games, Nvidia broadened their use into other markets, including artificial intelligence (AI), professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market.
+In the early 2000s, the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs for a broad range of compute-intensive applications. As a result, as of 2025, Nvidia controlled more than 80% of the market for GPUs used in training and deploying AI models, and provided chips for over 75% of the world's TOP500 supercomputers. The company has also expanded into gaming hardware and services, with products such as the Shield Portable, Shield Tablet, and Shield TV, and operates the GeForce Now cloud gaming service. Furthermore, it has developed the Tegra line of mobile processors for smartphones, tablets, and automotive infotainment systems.
+In 2023, Nvidia became the seventh U.S. company to reach a US$1 trillion valuation. In 2025, driven by soaring global demand for AI data center hardware in the midst of the AI boom, Nvidia became the first company in the world to surpass US$4 trillion and US$5 trillion in market capitalization. For its strength, size and market capitalization, Nvidia has been selected as one of Bloomberg's "Magnificent Seven", the seven biggest companies on the stock market in these regards.
+
+== History ==
+
+=== Founding ===
+
+Nvidia was founded on April 5, 1993, by Jensen Huang, a Taiwanese-American electrical engineer who was previously the director of CoreWare at LSI Logic and a microprocessor designer at AMD; Chris Malachowsky, an engineer who worked at Sun Microsystems; and Curtis Priem, who was previously a senior staff engineer and graphics chip designer at IBM and Sun Microsystems. In late 1992, the three men agreed to start the company in a meeting at a Denny's roadside diner on Berryessa Road in East San Jose.
+At the time, Malachowsky and Priem were frustrated with Sun's management and were looking to leave, but Huang was on "firmer ground", in that he was already running his own division at LSI. The three co-founders discussed a vision of the future which was so compelling that Huang decided to leave LSI and become the chief executive officer of their new startup.
+The three co-founders envisioned graphics-based processing as the best trajectory for tackling challenges that had eluded general-purpose computing methods. As Huang later explained: "We also observed that video games were simultaneously one of the most computationally challenging problems and would have incredibly high sales volume. Those two conditions don't happen very often. Video games was our killer app — a flywheel to reach large markets funding huge R&D to solve massive computational problems."
+The first problem was who would quit first. Huang's wife, Lori, did not want him to resign from LSI unless Malachowsky resigned from Sun at the same time, and Malachowsky's wife, Melody, felt the same way about Huang. Priem broke that deadlock by resigning first from Sun, effective December 31, 1992. According to Priem, this put pressure on Huang and Malachowsky to not leave him to "flail alone", so they gave notice too. Huang left LSI and "officially joined Priem on February 17", which was also Huang's 30th birthday, while Malachowsky left Sun in early March. In early 1993, the three founders began working together on their new startup in Priem's townhouse in Fremont, California. 
+With $40,000 in the bank (equivalent to $89,000 in 2025), the company was born. The company subsequently received $20 million of venture capital funding from Sequoia Capital, Sutter Hill Ventures, and others.
+During the late 1990s, Nvidia was one of 70 startup companies pursuing the idea that graphics acceleration for video games was the path to the future. Only two survived: Nvidia and ATI Technologies, the latter of which merged into AMD.
+Nvidia initially had no name. Priem's first idea was "Primal Graphics", a syllabic abbreviation of two of the founders' last names, but that left out Huang. They soon discovered it was impossible to create a workable name with syllables from all three founders' names, after considering "Huaprimal", "Prihuamal", "Malluapri", etc. The next idea came from Priem's idea for the name of Nvidia's first product. Priem originally wanted to call it the "GXNV", as in the "next version" of the GX graphics chips which he had worked on at Sun. Then Huang told Priem to "drop the GX", resulting in the name "NV". Priem made a list of words with the letters "NV" in them. At one point, Malachowsky and Priem wanted to call the company NVision, but that name was already taken by a manufacturer of toilet paper. Both Priem and Huang have taken credit for coming up with the name Nvidia, from "invidia", the Latin word for "envy".
+After the company outgrew Priem's townhouse, its original headquarters office was in Sunnyvale, California.
+
+=== 2019 acquisition of Mellanox Technologies ===
+
+On March 11, 2019, Nvidia announced a deal to buy Mellanox Technologies for $6.9 billion to substantially expand its footprint in the high-performance computing market. The acquisition of the Israeli firm, a longtime supplier to the Israeli military, led to the 2023 launch of "Israel-1," described as the country's most powerful AI supercomputer. In May 2019, Nvidia announced new RTX Studio laptops. The creators say that the new laptop is going to be seven times faster than a top-end MacBook Pro with a Core i9 and AMD's Radeon Pro Vega 20 graphics in apps like Maya and RedCine-X Pro. In August 2019, Nvidia announced Minecraft RTX, an official Nvidia-developed patch for the game Minecraft adding real-time DXR ray tracing exclusively to the Windows 10 version of the game. The whole game is, in Nvidia's words, "refit" with path tracing, which dramatically affects the way light, reflections, and shadows work inside the engine.
+
+=== Leadership ===
+
+Nvidia's key management as of March 2024 consists of:
+
+Jensen Huang, founder, president and chief executive officer
+Chris Malachowsky, founder and Nvidia fellow
+Colette Kress, executive vice president and chief financial officer
+Jay Puri, executive vice president of worldwide field operations
+Debora Shoquist, executive vice president of operations
+Tim Teter, executive vice president, general counsel and secretary
+
+== Product families ==
+
+Nvidia's product families include graphics processing units, wireless communication devices, and automotive hardware and software, such as:
+
+GeForce, consumer-oriented graphics processing products
+RTX, professional visual computing graphics processing products (replacing GTX and Quadro)
+NVS, a multi-display business graphics processor
+Tegra, a system on a chip series for mobile devices
+Tesla, line of dedicated general-purpose GPUs for high-end image generation applications in professional and scientific fields
+nForce, a motherboard chipset created by Nvidia for Intel (Celeron, Pentium and Core 2) and AMD (Athlon and Duron) microprocessors
+GRID, a set of hardware and services by Nvidia for graphics virtualization
+Shield, a range of gaming hardware including the Shield Portable, Shield Tablet and Shield TV
+Drive, a range of hardware and software products for designers and manufacturers of autonomous vehicles. The Drive PX-series is a high-performance computer platform aimed at autonomous driving through deep learning, while Driveworks is an operating system for driverless cars.
+BlueField, a range of data processing units, initially inherited from its acquisition of Mellanox Technologies
+Datacenter/server class CPU, codenamed Grace, released in 2023
+DGX, an enterprise platform designed for deep learning applications
+Maxine, a platform providing developers a suite of AI-based conferencing software
+Omniverse, a platform for creating and operating metaverse applications

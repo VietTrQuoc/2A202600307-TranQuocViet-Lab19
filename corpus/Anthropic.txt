@@ -1,0 +1,37 @@
+# Anthropic
+URL: https://en.wikipedia.org/wiki/Anthropic
+
+Anthropic is an American artificial intelligence (AI) company headquartered in San Francisco. It has developed a range of large language models (LLMs) named Claude and focuses on AI safety.
+Anthropic was founded in 2021 by former members of OpenAI, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. The company is privately held and, as of February 2026, had an estimated value of $380 billion.
+
+== History ==
+
+== Business structure ==
+
+According to Anthropic, its goal is to research AI systems' safety and reliability. The Amodei siblings were among those who left OpenAI due to directional differences. Anthropic operates as a public benefit corporation.
+Anthropic's "Long-Term Benefit Trust" is a purpose trust for "the responsible development and maintenance of advanced AI for the long-term benefit of humanity". It holds Class T shares in the PBC, which allow it to elect directors to Anthropic's board. As of January 2026, the members of the Trust are Neil Buddy Shah, Mariano-Florentino Cuéllar, and Richard Fontaine.
+In January 2026, Anthropic introduced a division called "Labs", with Mike Krieger (formerly the company's Chief Product Officer) joining it.
+In March 2026, Anthropic launched the Anthropic Institute, a think tank led by Jack Clark studying AI.
+
+== Product ==
+
+Anthropic's flagship product line is the "Claude" series of large language models, which some employees consider a reference to mathematician Claude Shannon. One of the techniques used to fine-tune Claude models is called "constitutional AI", in which the LLM is trained to adhere to a set of principles called a constitution. The company makes the models available via a web interface, an API, Amazon Bedrock, an iOS app, and Mac and Windows desktop apps.
+Claude Code is a command-line AI agent designed for coding. "Cowork" is an equivalent with a graphical user interface, intended to be simpler to use. While Claude Code is tailored toward developers, Cowork is designed for non-technical users, enabling them to automate file and task management (including reading, editing and writing new files) without requiring programming knowledge.
+With the advent of Claude Code, vibe coding became increasingly popular. Vibe coding is a programming approach in which users describe desired outcomes in natural language and let an AI agent write the code. The term was coined by AI researcher Andrej Karpathy in February 2025 and rapidly gained popularity as AI coding tools became more ubiquitous.
+
+=== Release history ===
+
+Claude's first two versions, Claude and Claude Instant, were released in March 2023, but only Anthropic-approved users could use them. The next iteration, Claude 2, was launched to the public in July 2023.
+In March 2024, Anthropic released three language models: Claude 3 Opus, Claude 3 Sonnet, and Claude 3 Haiku, in decreasing order of performance. In June 2024, it released Claude 3.5 Sonnet.
+In May 2025, Anthropic released Claude 4 Opus and Sonnet. In February 2026, it released Claude Opus 4.6, followed by Sonnet 4.6.
+
+== Funding ==
+
+In April 2022, Anthropic announced it had received $580 million in funding, including a $500 million investment from FTX under the leadership of Sam Bankman-Fried. In September 2023, Amazon announced a partnership with Anthropic. Amazon became a minority stakeholder by initially investing $1.25 billion and planning a total investment of $4 billion. The remaining $2.75 billion was invested in March 2024. In November 2024, Amazon invested another $4 billion, doubling its total investment. As part of the deal, Anthropic uses Amazon Web Services (AWS) as its primary cloud provider and makes its AI models available to AWS customers.
+In October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time. In March 2025, Google agreed to invest another $1 billion in Anthropic.
+Anthropic raised $3.5 billion in a Series E funding round in March 2025, achieving a post-money valuation of $61.5 billion, led by Lightspeed Venture Partners with participation from several major investors.
+In September 2025, Anthropic completed a Series F funding round, raising $13 billion at a post-money valuation of $183 billion. The round was co-led by Iconiq Capital, Fidelity Management & Research, and Lightspeed Venture Partners, with participation from the Qatar Investment Authority and other investors.
+On 31 December 2025, it was confirmed that Anthropic had signed a term sheet for a $10 billion funding round led by Coatue and GIC, at a $350 billion valuation.
+On February 12, 2026, Anthropic announced that it had raised $30 billion in a Series G funding round, bringing its post-money valuation to $380 billion.
+
+== Research ==

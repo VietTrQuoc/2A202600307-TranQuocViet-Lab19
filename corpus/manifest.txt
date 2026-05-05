@@ -1,0 +1,10 @@
+OpenAI	OpenAI.txt	16776
+Anthropic	Anthropic.txt	4759
+Google DeepMind	Google_DeepMind.txt	4990
+Google	Google.txt	8555
+Microsoft	Microsoft.txt	13886
+Nvidia	Nvidia.txt	8634
+Meta Platforms	Meta_Platforms.txt	11088
+Sam Altman	Sam_Altman.txt	3132
+Elon Musk	Elon_Musk.txt	3605
+Dario Amodei	Dario_Amodei.txt	6293
